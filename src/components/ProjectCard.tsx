@@ -113,7 +113,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
           {/* 
             WOOD TYPE & DATE
-            Small, subtle metadata using warm-gray
+            Small, subtle metadata using warmgray
             flex = horizontal layout, gap = spacing between items
           */}
           <div className="
@@ -121,7 +121,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             items-center 
             gap-3 
             text-sm 
-            text-warm-gray
+            text-warmgray
             font-body
           ">
             <span className="font-medium">{project.wood}</span>
@@ -163,7 +163,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
                   px-3 
                   py-1 
                   bg-sand 
-                  text-warm-gray
+                  text-warmgray
                   rounded-full
                   font-body
                 "

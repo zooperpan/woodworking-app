@@ -259,7 +259,7 @@ export default function ProjectGallery({ images, projectTitle }: ProjectGalleryP
       <p className="
         text-center 
         text-sm 
-        text-warm-gray 
+        text-warmgray 
         italic
         font-body
       ">

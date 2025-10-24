@@ -21,7 +21,7 @@
   
   --cream: #FAF8F3;           /* Soft off-white, like aged paper */
   --sand: #E8E3D6;            /* Warm beige, like light wood */
-  --warm-gray: #A69C8A;       /* Muted taupe for subtle text */
+  --warmgray: #A69C8A;       /* Muted taupe for subtle text */
   --charcoal: #3A3731;        /* Deep brown-black for main text */
   --walnut: #5D4E37;          /* Rich brown, like walnut wood */
   --oak: #B8956A;             /* Warm tan, like oak */
@@ -52,7 +52,7 @@
   /* Custom color tokens for Tailwind */
   --color-cream: var(--cream);
   --color-sand: var(--sand);
-  --color-warm-gray: var(--warm-gray);
+  --color-warmgray: var(--warmgray);
   --color-charcoal: var(--charcoal);
   --color-walnut: var(--walnut);
   --color-oak: var(--oak);
@@ -70,7 +70,7 @@
   :root {
     --background: #2A2520;     /* Warm dark brown, not pure black */
     --foreground: #FAF8F3;     /* Cream for text */
-    --warm-gray: #B8B0A1;      /* Lighter gray for dark mode */
+    --warmgray: #B8B0A1;      /* Lighter gray for dark mode */
   }
 }
 

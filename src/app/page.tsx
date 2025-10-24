@@ -44,7 +44,7 @@ export default function Home() {
         from-sand 
         to-cream
         border-b 
-        border-warm-gray/20
+        border-warmgray/20
       ">
         <div className="content-container section-spacing">
           
@@ -66,7 +66,7 @@ export default function Home() {
             <p className="
               text-xl 
               md:text-2xl 
-              text-warm-gray 
+              text-warmgray 
               leading-relaxed
               font-body
             ">
@@ -85,7 +85,7 @@ export default function Home() {
               gap-8 
               pt-4 
               text-sm 
-              text-warm-gray
+              text-warmgray
               font-body
             ">
               <div>
@@ -130,7 +130,7 @@ export default function Home() {
           </h2>
           <p className="
             text-lg 
-            text-warm-gray
+            text-warmgray
             font-body
           ">
             Explore the projects, from intricate boxes to full furniture pieces.
@@ -175,7 +175,7 @@ export default function Home() {
           <div className="
             text-center 
             py-24 
-            text-warm-gray
+            text-warmgray
           ">
             <p className="text-xl font-body">
               No projects yet. Check back soon!
@@ -190,14 +190,14 @@ export default function Home() {
       */}
       <footer className="
         border-t 
-        border-warm-gray/20 
+        border-warmgray/20 
         mt-24
       ">
         <div className="
           content-container 
           py-12 
           text-center 
-          text-warm-gray
+          text-warmgray
         ">
           <p className="font-body">
             Handcrafted with care © 2024

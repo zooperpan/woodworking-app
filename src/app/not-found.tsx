@@ -52,7 +52,7 @@ export default function NotFound() {
         {/* ERROR MESSAGE */}
         <p className="
           text-lg 
-          text-warm-gray 
+          text-warmgray 
           leading-relaxed
           font-body
         ">

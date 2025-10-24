@@ -49,7 +49,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
               inline-flex 
               items-center 
               gap-2 
-              text-warm-gray 
+              text-warmgray 
               hover:text-walnut
               transition-smooth
               font-body
@@ -102,7 +102,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
               
               <p className="
                 text-xl 
-                text-warm-gray
+                text-warmgray
                 leading-relaxed
                 font-body
               ">
@@ -257,7 +257,7 @@ export default function ProjectDetail({ project }: ProjectDetailProps) {
               <div className="border-t border-sand pt-6">
                 <p className="
                   text-sm 
-                  text-warm-gray 
+                  text-warmgray 
                   italic
                   leading-relaxed
                   font-body
@@ -291,7 +291,7 @@ function SpecItem({ label, value, subtitle }: SpecItemProps) {
     <div className="space-y-1">
       <dt className="
         text-sm 
-        text-warm-gray 
+        text-warmgray 
         uppercase 
         tracking-wider
         font-body
@@ -308,7 +308,7 @@ function SpecItem({ label, value, subtitle }: SpecItemProps) {
       </dd>
       {/* Conditionally render subtitle if provided */}
       {subtitle && (
-        <p className="text-xs text-warm-gray">{subtitle}</p>
+        <p className="text-xs text-warmgray">{subtitle}</p>
       )}
     </div>
   );
