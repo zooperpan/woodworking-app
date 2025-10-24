@@ -1,0 +1,165 @@
+/* 
+  WOODWORKING PORTFOLIO - GLOBAL STYLES
+  Japanese/Western aesthetic with warm, natural tones
+*/
+
+/* Import serif fonts from Google Fonts for that classic, crafted feel */
+/* NOTE: @import for external resources must come BEFORE @import "tailwindcss" */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400;600;700&family=Lora:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* 
+  CSS CUSTOM PROPERTIES (Variables)
+  These are reusable values we can reference throughout our styles
+  "--variable-name" creates a variable, "var(--variable-name)" uses it
+*/
+
+:root {
+  /* WARM, NATURAL COLOR PALETTE */
+  /* Inspired by wood, paper, and natural materials */
+  
+  --cream: #FAF8F3;           /* Soft off-white, like aged paper */
+  --sand: #E8E3D6;            /* Warm beige, like light wood */
+  --warm-gray: #A69C8A;       /* Muted taupe for subtle text */
+  --charcoal: #3A3731;        /* Deep brown-black for main text */
+  --walnut: #5D4E37;          /* Rich brown, like walnut wood */
+  --oak: #B8956A;             /* Warm tan, like oak */
+  
+  /* PRIMARY COLORS */
+  --background: var(--cream);
+  --foreground: var(--charcoal);
+  --accent: var(--walnut);
+  --accent-light: var(--oak);
+  
+  /* SPACING (Japanese ma - negative space) */
+  --space-xs: 0.5rem;         /* 8px */
+  --space-sm: 1rem;           /* 16px */
+  --space-md: 2rem;           /* 32px */
+  --space-lg: 4rem;           /* 64px */
+  --space-xl: 6rem;           /* 96px */
+  --space-2xl: 8rem;          /* 128px */
+}
+
+/* 
+  THEME CONFIGURATION
+  Tailwind v4 uses @theme inline to define custom design tokens
+*/
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  /* Custom color tokens for Tailwind */
+  --color-cream: var(--cream);
+  --color-sand: var(--sand);
+  --color-warm-gray: var(--warm-gray);
+  --color-charcoal: var(--charcoal);
+  --color-walnut: var(--walnut);
+  --color-oak: var(--oak);
+  
+  /* Typography - Serif fonts for elegance */
+  --font-serif: 'Crimson Pro', 'Georgia', serif;
+  --font-body: 'Lora', 'Georgia', serif;
+}
+
+/* 
+  DARK MODE (optional - respects user's system preference)
+  Warmer, less harsh than standard dark mode
+*/
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #2A2520;     /* Warm dark brown, not pure black */
+    --foreground: #FAF8F3;     /* Cream for text */
+    --warm-gray: #B8B0A1;      /* Lighter gray for dark mode */
+  }
+}
+
+/* 
+  BASE STYLES
+  Applied to the entire document
+*/
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+  
+  /* Smooth scrolling for better UX */
+  scroll-behavior: smooth;
+  
+  /* Better text rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 
+  TYPOGRAPHY DEFAULTS
+  Headings use Crimson Pro (more decorative serif)
+*/
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.02em;    /* Slightly tighter for elegance */
+}
+
+/* 
+  UTILITY CLASSES
+  Custom classes for common patterns
+*/
+
+/* Japanese-inspired section spacing */
+.section-spacing {
+  padding-top: var(--space-xl);
+  padding-bottom: var(--space-xl);
+}
+
+/* Maximum content width for readability */
+.content-container {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--space-md);
+  padding-right: var(--space-md);
+}
+
+/* Subtle elevation (like layered paper) */
+.card-shadow {
+  box-shadow: 0 2px 8px rgba(58, 55, 49, 0.08), 
+              0 8px 24px rgba(58, 55, 49, 0.06);
+}
+
+/* Smooth transitions for interactive elements */
+.transition-smooth {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Image aspect ratio for consistency */
+.aspect-photo {
+  aspect-ratio: 4 / 3;
+}
+
+.aspect-portrait {
+  aspect-ratio: 3 / 4;
+}
+
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}
+
+/* 
+  ANIMATIONS
+  Subtle, elegant transitions
+*/
+
+/* Fade in animation for image gallery */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}

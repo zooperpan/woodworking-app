@@ -1,0 +1,15 @@
+# Netlify Configuration File
+# This tells Netlify how to build and deploy your site
+
+[build]
+  # Command to build your site
+  command = "npm run build"
+  
+  # Folder containing the built site
+  publish = "out"
+
+# Redirect rules for single-page app behavior
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
