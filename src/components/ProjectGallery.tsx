@@ -15,6 +15,7 @@
 import { useState } from 'react';
 import Image from 'next/image';
 import { ProjectImage } from '@/types/project';
+import { getThumbnailUrl } from '@/lib/images';
 
 /**
  * COMPONENT PROPS
@@ -240,7 +241,7 @@ export default function ProjectGallery({ images, projectTitle }: ProjectGalleryP
               aria-label={`View image ${index + 1}: ${image.alt}`}
             >
               <Image
-                src={image.url}
+                src={getThumbnailUrl(image.url)}
                 alt={image.alt}
                 fill
                 sizes="(max-width: 768px) 33vw, (max-width: 1200px) 20vw, 15vw"

@@ -50,7 +50,7 @@ export interface WoodworkingProject {
   // TIMELINE & DIFFICULTY
   dateCompleted: string;         // When finished, in ISO format: "YYYY-MM-DD"
   timeInvested: number;          // Hours spent on the project
-  difficulty: "Beginner" | "Intermediate" | "Advanced";
+  difficulty: "Beginner" | "Intermediate" | "Advanced" | "Expert";
                                  // The "|" means "or" - must be one of these three values
   
   // VISUAL MEDIA

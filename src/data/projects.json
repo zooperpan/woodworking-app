@@ -1,0 +1,307 @@
+{
+  "projects": [
+    {
+      "id": "chocolate-box-2023",
+      "title": "Chocolate Box Set",
+      "description": "A small set of boxes with a kumoko pattern on top made from African walnut and basswood.",
+      "wood": "African Walnut",
+      "dimensions": {
+        "length": 19,
+        "width": 12,
+        "height": 8,
+        "unit": "centimeters"
+      },
+      "dateCompleted": "2023-06-15",
+      "techniques": [
+        "Mitered Joint",
+        "Wood Spline",
+        "Kumiko"
+      ],
+      "images": [
+        {
+          "url": "/images/projects/box_set.webp",
+          "alt": "All three boxes with the kumiko top. African walnut blends nicely with basswood",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/projects/box_set_open.webp",
+          "alt": "Basswood also used for the interior of the boxes.",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/box_set_fireplace.webp",
+          "alt": "Seek a hidden delight where the hearth's warmth lingers...",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/box_set_splines.webp",
+          "alt": "Splines also from basswood to hold everything together.",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/box_top.webp",
+          "alt": "Handmade kumiko tool used for creating the top",
+          "isPrimary": false
+        }
+      ],
+      "story": "After experimenting with miter joints, I decided to make a small set of boxes. The asanoha kumiko pattern seemed a perfect fit for the top. Initially created the rectanglular, but decided was not enough, so after some work, the whole set was complete.",
+      "timeInvested": 50,
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "ash-chest-2025",
+      "title": "Chest With Drawers",
+      "description": "A chest with drawers and a sliding door made from a variety of wood species.",
+      "wood": "European Ash",
+      "dimensions": {
+        "length": 64,
+        "width": 33,
+        "height": 36,
+        "unit": "centimeters"
+      },
+      "dateCompleted": "2025-02-05",
+      "techniques": [
+        "Dovetail Joinery",
+        "Proud Dovetails",
+        "Shellac Finish"
+      ],
+      "images": [
+        {
+          "url": "/images/projects/chest.webp",
+          "alt": "Case of the chest made of European ash",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/projects/chest_open.webp",
+          "alt": "More than half time invested was spend on the drawers and their runners",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/chest_right.webp",
+          "alt": "The right side of drawers is made from African Walnut, while the frame is from Black Walnut",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/chest_blind_dovetail.webp",
+          "alt": "The left side is all from Black Walnut. Blind dovetails show excellent contrast with basswood sides",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/chest_dovetail.webp",
+          "alt": "Proud dovetails on the case creates playful shadows and hides small mistakes",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/chest_pulls.webp",
+          "alt": "In this project, even the pulls are handmade. No metal is used at all",
+          "isPrimary": false
+        }
+      ],
+      "story": "I started out with a plan to build a small bookshelf from European ash. The wood had other ideas, however, and its extreme twisting forced me to pivot to a smaller chest. This turned out to be a great opportunity to mix different wood species, and the final piece features European ash, black and African walnut, basswood, and fir. The project was a long one, but the end result was well worth the effort.",
+      "timeInvested": 250,
+      "difficulty": "Expert"
+    },
+    {
+      "id": "big-cabinet-2021",
+      "title": "Display Wall Cabinet",
+      "description": "A wall mouned cabinet with open shelves for displaying everyday use objects.",
+      "wood": "European Ash",
+      "dimensions": {
+        "length": 65,
+        "width": 22,
+        "height": 90,
+        "unit": "centimeters"
+      },
+      "dateCompleted": "2021-05-18",
+      "techniques": [
+        "Dovetail Joinery",
+        "Proud Dovetails",
+        "Kumiko"
+      ],
+      "images": [
+        {
+          "url": "/images/projects/big_cabinet_side.webp",
+          "alt": "European ash case hanging on the wall, with proud dovetails on every corner",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/projects/big_cabinet.webp",
+          "alt": "Open shelves for the teapots, with a small door and drawers below for everything else",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/big_cabinet_kumiko.webp",
+          "alt": "Asanoha kumiko on the door. The same pattern found its way onto the box set a couple of years later",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/big_cabinet_bottom.webp",
+          "alt": "Darker drawer fronts give a nice contrast against the light ash frame",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/big_cabinet_open.webp",
+          "alt": "Dovetailed drawers to match the dovetailed case",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/big_cabinet_proud.webp",
+          "alt": "Proud dovetails along the bottom edge, catching the light from below",
+          "isPrimary": false
+        }
+      ],
+      "story": "One of my favorite designs by Mike Peckovic. The original dimensions are smaller, so I had to do some adjustments. Handling those lengthy sides in my extra-small workshop was giving me headaches, but all went well at the end.",
+      "timeInvested": 180,
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "basket-2024",
+      "title": "Small Basket",
+      "description": "A small white oak basket to curry your hobbie's tools around.",
+      "wood": "White Oak",
+      "dimensions": {
+        "length": 28,
+        "width": 21,
+        "height": 28,
+        "unit": "centimeters"
+      },
+      "dateCompleted": "2024-05-18",
+      "techniques": [
+        "Dovetail Joinery",
+        "Proud Dovetails",
+        "Wedged Through Tenon"
+      ],
+      "images": [
+        {
+          "url": "/images/projects/basket.webp",
+          "alt": "A small white oak basket with curved ends rising up to the handle",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/projects/basket_top_view.webp",
+          "alt": "From above, plenty of room inside for whatever needs carrying",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/basket_dovetail.webp",
+          "alt": "Small dovetails along the base, the end grain standing out against the oak",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/basket_handle.webp",
+          "alt": "Twine wrapped around the handle for a more comfortable grip",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/basket_top_close.webp",
+          "alt": "Wedged through tenon locks the handle in place. No glue needed to keep it there",
+          "isPrimary": false
+        }
+      ],
+      "story": "After the long months working on the bigger projects, I needed something small and quick to clear my head. A basket seemed like the perfect excuse to practise dovetails and try out a wedged through tenon without the pressure of a large piece. White oak was left over from a previous project, and the twine on the handle was a must to complete the rustic style I was looking for.",
+      "timeInvested": 50,
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "coffee-table-2025",
+      "title": "Coffee Table",
+      "description": "A coffee table in the Arts and Crafts style with a lower shelf.",
+      "wood": "Red Oak",
+      "dimensions": {
+        "length": 105,
+        "width": 55,
+        "height": 45,
+        "unit": "centimeters"
+      },
+      "dateCompleted": "2025-12-24",
+      "techniques": [
+        "Through tenons Joinery",
+        "Shellac Finish",
+        "Mortise and Tenon"
+      ],
+      "images": [
+        {
+          "url": "/images/projects/coffee_table.webp",
+          "alt": "Red oak coffee table in the Arts and Crafts style, with a lower shelf for books",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/projects/coffee_table_front_close.webp",
+          "alt": "Keyhole cutout shared between the two slats, a classic Arts and Crafts detail",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/coffee_table_over.webp",
+          "alt": "Shellac brings out the red oak grain on the top",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/coffee_table_side.webp",
+          "alt": "Through tenons on the stretcher and legs show exactly how everything holds together",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/coffee_table_under.webp",
+          "alt": "A low angle shows the corbels supporting the top",
+          "isPrimary": false
+        }
+      ],
+      "story": "Always wanted to make a coffee table for the living room, since the mass-produced industrial I had did not fit my aeshetics. Could not come up with a design, until finally a Fine Woodworking issue came into my notice, featuring this particular design in its cover. I was initially troubled with the small tilt of its legs, but managed to figure it out after all.",
+      "timeInvested": 70,
+      "difficulty": "Intermediate"
+    },
+    {
+      "id": "winebar-2021",
+      "title": "Wine Bar",
+      "description": "A wine bar hanging on a James Krenov style stand.",
+      "wood": "European Ash, African Walnut",
+      "dimensions": {
+        "length": 43,
+        "width": 33,
+        "height": 142,
+        "unit": "centimeters"
+      },
+      "dateCompleted": "2021-12-10",
+      "techniques": [
+        "Through tenons Joinery",
+        "Proud Dovetails",
+        "Mortise and Tenon"
+      ],
+      "images": [
+        {
+          "url": "/images/projects/winebar.webp",
+          "alt": "European ash cabinet sitting on an African walnut stand, in the spirit of James Krenov",
+          "isPrimary": true
+        },
+        {
+          "url": "/images/projects/winebar_front.webp",
+          "alt": "A single kumiko square breaks up the grid of the door",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/winebar_side.webp",
+          "alt": "The light ash case stands out nicely against the darker walnut stand",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/winebar_kumiko.webp",
+          "alt": "Asanoha pattern once more, this time just one small square in the middle of the door",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/winebar_dovtails.webp",
+          "alt": "Proud dovetails running along the top of the case",
+          "isPrimary": false
+        },
+        {
+          "url": "/images/projects/winebar_light.webp",
+          "alt": "With the light on inside, the bottles glow through the door",
+          "isPrimary": false
+        }
+      ],
+      "story": "On the opposite side of the Display Wall Cabinet, next to the fireplace, a narrow space was waiting to be filled. No better place for a warm tall and thin winebar. Used again European Ash, to much both sides of the fireplace, and an African Walnut from a slab my father had bought some 25 years ago. Here sitting next to a window, to show off its nice color contrast.",
+      "timeInvested": 150,
+      "difficulty": "Advanced"
+    }
+  ]
+}

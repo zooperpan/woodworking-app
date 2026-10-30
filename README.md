@@ -20,6 +20,36 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Adding Project Images
+
+The site is a static export, so Next.js doesn't resize images. Full-size camera photos are instead converted to web-friendly WebP files with a script.
+
+1. Put the original photo (`.jpg`, `.jpeg` or `.png`) in `originals/projects/`.
+2. Generate the web versions:
+
+   ```bash
+   npm run images
+   ```
+
+   For each photo this creates two files in `public/images/projects/`:
+   - `name.webp`: 2400px wide, used for the main gallery image
+   - `name-thumb.webp`: 800px wide, used for gallery thumbnails and project cards
+
+   Photos that already have up-to-date WebP versions are skipped.
+3. Add the image to the project in `src/data/projects.json`, using the `.webp` path (the thumbnail is found automatically):
+
+   ```json
+   {
+     "url": "/images/projects/name.webp",
+     "alt": "Short description of the photo",
+     "isPrimary": false
+   }
+   ```
+
+4. Commit the new `.webp` files in `public/images/projects/`.
+
+`originals/` is git-ignored because the photos are large (about 200 MB in total), so keep a backup of them somewhere else.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

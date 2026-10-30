@@ -14,6 +14,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { WoodworkingProject } from '@/types/project';
 import { getPrimaryImage } from '@/lib/projects';
+import { getThumbnailUrl } from '@/lib/images';
 
 /**
  * COMPONENT PROPS
@@ -30,8 +31,8 @@ interface ProjectCardProps {
  * Same as: function ProjectCard(props) { const project = props.project; }
  */
 export default function ProjectCard({ project }: ProjectCardProps) {
-  // Get the primary image URL for this project
-  const imageUrl = getPrimaryImage(project);
+  // Get the primary image for this project (the smaller thumbnail is plenty for a card)
+  const imageUrl = getThumbnailUrl(getPrimaryImage(project));
   
   return (
     /**

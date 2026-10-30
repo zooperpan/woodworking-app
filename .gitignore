@@ -20,6 +20,13 @@
 # production
 /build
 
+# full-size photos (web versions are generated into public/ with `npm run images`)
+/originals/
+
+# local notes (only README.md is pushed)
+*.md
+!README.md
+
 # misc
 .DS_Store
 *.pem

@@ -102,7 +102,7 @@ export default function Home() {
               </div>
               <div>
                 <span className="block text-3xl font-serif font-semibold text-charcoal">
-                  2024
+                  2026
                 </span>
                 <span>Active Year</span>
               </div>
@@ -200,7 +200,7 @@ export default function Home() {
           text-warmgray
         ">
           <p className="font-body">
-            Handcrafted with care © 2024
+            Handcrafted with care © 2026
           </p>
         </div>
       </footer>
